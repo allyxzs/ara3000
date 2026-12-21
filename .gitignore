@@ -1,0 +1,15 @@
+# ARA 3000 — Dreamer (local-first static page; nothing to build)
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
+# Personal dream-journal exports must never be committed
+*.dream-export.json
+dream-journal*.json
